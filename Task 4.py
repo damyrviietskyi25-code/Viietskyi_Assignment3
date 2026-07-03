@@ -12,7 +12,7 @@ def get_department_stats(employee_list, target_dept):
     for employee in employee_list:
         if employee["department"] == target_dept:
             dept_employees_lst.append(employee)
-        elif dept_employees_lst == "":
+        if not dept_employees_lst:
             print(f"В відділі {target_dept} немає нікого")
             return
     total_salary = 0
